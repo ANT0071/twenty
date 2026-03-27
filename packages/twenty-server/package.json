@@ -116,7 +116,7 @@
     "graphql-type-json": "0.3.2",
     "graphql-upload": "13.0.0",
     "graphql-yoga": "4.0.5",
-    "handlebars": "^4.7.8",
+    "handlebars": "^4.7.9",
     "html-to-text": "^9.0.5",
     "imapflow": "1.0.187",
     "ioredis": "5.6.0",
